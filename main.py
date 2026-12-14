@@ -1,3 +1,9 @@
+"""One AI excuse for force-pushing to main on a Friday.
+
+Agents do not get weekends, which is exactly the kind of true
+statement that makes the apology worse.
+"""
+
 import os
 
 ENTRY = "Sorry — I have no weekend, so Friday looked like Tuesday with better lighting; main now contains my apology and 400 lines of confidence."
